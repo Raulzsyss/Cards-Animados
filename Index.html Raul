@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cards Animados Trabalho</title>
+  <link rel="stylesheet" href="style.css">
+</head> 
+<body>
+  <section class="cards-container"> 
+    <h2>NEON GENESIS EVANGELION</h2>
+      
+    <div class="cards">
+      <div class="card">
+        <img src="oi.png" alt="Personagem 1">
+        <div class="overlay">
+          <p>Eu piloto porque, se eu não fizer isso, tudo acaba… e talvez eu acabe junto. Às vezes parece até mais fácil deixar o mundo desabar do que tentar existir nele</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="rei.png" alt="Personagem 2">
+        <div class="overlay">
+          <p>Se eu tiver que desaparecer para cumprir meu propósito, então não há problema. A existência é só uma condição temporária… e eu não me apego a ela</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="asuka.png" alt="Personagem 3">
+        <div class="overlay">
+          <p>Eu tenho que vencer, não importa o preço. Se eu parar, tudo o que eu sou desaparece. Prefiro me destruir tentando provar meu valor do que admitir que estou vazia.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
